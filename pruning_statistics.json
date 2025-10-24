@@ -1,0 +1,729 @@
+{
+  "original_size": 47777,
+  "pruned_size": 39333,
+  "removed": 8444,
+  "removal_rate": 0.1767377608472696,
+  "leaf_statistics": [
+    {
+      "leaf_id": 78,
+      "total": 792,
+      "kept": 478,
+      "removed": 314,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 72,
+      "total": 919,
+      "kept": 698,
+      "removed": 221,
+      "majority_label": 1
+    },
+    {
+      "leaf_id": 28,
+      "total": 178,
+      "kept": 129,
+      "removed": 49,
+      "majority_label": 1
+    },
+    {
+      "leaf_id": 111,
+      "total": 99,
+      "kept": 88,
+      "removed": 11,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 71,
+      "total": 4966,
+      "kept": 4581,
+      "removed": 385,
+      "majority_label": 1
+    },
+    {
+      "leaf_id": 2,
+      "total": 8051,
+      "kept": 8051,
+      "removed": 0,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 81,
+      "total": 6434,
+      "kept": 5015,
+      "removed": 1419,
+      "majority_label": 1
+    },
+    {
+      "leaf_id": 99,
+      "total": 81,
+      "kept": 67,
+      "removed": 14,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 191,
+      "total": 416,
+      "kept": 414,
+      "removed": 2,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 74,
+      "total": 1913,
+      "kept": 1539,
+      "removed": 374,
+      "majority_label": 1
+    },
+    {
+      "leaf_id": 125,
+      "total": 168,
+      "kept": 144,
+      "removed": 24,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 175,
+      "total": 422,
+      "kept": 343,
+      "removed": 79,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 146,
+      "total": 505,
+      "kept": 385,
+      "removed": 120,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 176,
+      "total": 496,
+      "kept": 434,
+      "removed": 62,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 50,
+      "total": 384,
+      "kept": 384,
+      "removed": 0,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 184,
+      "total": 307,
+      "kept": 298,
+      "removed": 9,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 37,
+      "total": 503,
+      "kept": 450,
+      "removed": 53,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 75,
+      "total": 2013,
+      "kept": 1361,
+      "removed": 652,
+      "majority_label": 1
+    },
+    {
+      "leaf_id": 82,
+      "total": 881,
+      "kept": 522,
+      "removed": 359,
+      "majority_label": 1
+    },
+    {
+      "leaf_id": 149,
+      "total": 93,
+      "kept": 73,
+      "removed": 20,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 163,
+      "total": 63,
+      "kept": 63,
+      "removed": 0,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 157,
+      "total": 169,
+      "kept": 139,
+      "removed": 30,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 198,
+      "total": 148,
+      "kept": 136,
+      "removed": 12,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 166,
+      "total": 384,
+      "kept": 331,
+      "removed": 53,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 193,
+      "total": 391,
+      "kept": 391,
+      "removed": 0,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 43,
+      "total": 292,
+      "kept": 167,
+      "removed": 125,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 79,
+      "total": 2603,
+      "kept": 1589,
+      "removed": 1014,
+      "majority_label": 1
+    },
+    {
+      "leaf_id": 84,
+      "total": 568,
+      "kept": 568,
+      "removed": 0,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 168,
+      "total": 109,
+      "kept": 109,
+      "removed": 0,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 88,
+      "total": 120,
+      "kept": 88,
+      "removed": 32,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 46,
+      "total": 666,
+      "kept": 512,
+      "removed": 154,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 66,
+      "total": 373,
+      "kept": 195,
+      "removed": 178,
+      "majority_label": 1
+    },
+    {
+      "leaf_id": 104,
+      "total": 96,
+      "kept": 88,
+      "removed": 8,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 6,
+      "total": 94,
+      "kept": 91,
+      "removed": 3,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 16,
+      "total": 61,
+      "kept": 53,
+      "removed": 8,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 123,
+      "total": 395,
+      "kept": 355,
+      "removed": 40,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 156,
+      "total": 354,
+      "kept": 310,
+      "removed": 44,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 47,
+      "total": 246,
+      "kept": 147,
+      "removed": 99,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 164,
+      "total": 673,
+      "kept": 628,
+      "removed": 45,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 202,
+      "total": 251,
+      "kept": 225,
+      "removed": 26,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 12,
+      "total": 104,
+      "kept": 89,
+      "removed": 15,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 150,
+      "total": 169,
+      "kept": 102,
+      "removed": 67,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 199,
+      "total": 200,
+      "kept": 194,
+      "removed": 6,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 98,
+      "total": 113,
+      "kept": 71,
+      "removed": 42,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 192,
+      "total": 124,
+      "kept": 121,
+      "removed": 3,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 108,
+      "total": 53,
+      "kept": 38,
+      "removed": 15,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 13,
+      "total": 86,
+      "kept": 60,
+      "removed": 26,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 153,
+      "total": 326,
+      "kept": 273,
+      "removed": 53,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 29,
+      "total": 125,
+      "kept": 72,
+      "removed": 53,
+      "majority_label": 1
+    },
+    {
+      "leaf_id": 173,
+      "total": 189,
+      "kept": 164,
+      "removed": 25,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 11,
+      "total": 93,
+      "kept": 73,
+      "removed": 20,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 24,
+      "total": 90,
+      "kept": 61,
+      "removed": 29,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 40,
+      "total": 390,
+      "kept": 334,
+      "removed": 56,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 39,
+      "total": 776,
+      "kept": 581,
+      "removed": 195,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 138,
+      "total": 170,
+      "kept": 96,
+      "removed": 74,
+      "majority_label": 1
+    },
+    {
+      "leaf_id": 116,
+      "total": 79,
+      "kept": 76,
+      "removed": 3,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 204,
+      "total": 57,
+      "kept": 56,
+      "removed": 1,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 141,
+      "total": 326,
+      "kept": 215,
+      "removed": 111,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 135,
+      "total": 479,
+      "kept": 364,
+      "removed": 115,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 132,
+      "total": 192,
+      "kept": 118,
+      "removed": 74,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 134,
+      "total": 422,
+      "kept": 283,
+      "removed": 139,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 107,
+      "total": 65,
+      "kept": 39,
+      "removed": 26,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 67,
+      "total": 389,
+      "kept": 222,
+      "removed": 167,
+      "majority_label": 1
+    },
+    {
+      "leaf_id": 110,
+      "total": 214,
+      "kept": 166,
+      "removed": 48,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 89,
+      "total": 181,
+      "kept": 167,
+      "removed": 14,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 131,
+      "total": 135,
+      "kept": 72,
+      "removed": 63,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 59,
+      "total": 183,
+      "kept": 138,
+      "removed": 45,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 167,
+      "total": 593,
+      "kept": 546,
+      "removed": 47,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 142,
+      "total": 95,
+      "kept": 48,
+      "removed": 47,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 56,
+      "total": 429,
+      "kept": 290,
+      "removed": 139,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 31,
+      "total": 130,
+      "kept": 70,
+      "removed": 60,
+      "majority_label": 1
+    },
+    {
+      "leaf_id": 188,
+      "total": 61,
+      "kept": 54,
+      "removed": 7,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 25,
+      "total": 76,
+      "kept": 67,
+      "removed": 9,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 147,
+      "total": 62,
+      "kept": 54,
+      "removed": 8,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 154,
+      "total": 215,
+      "kept": 161,
+      "removed": 54,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 63,
+      "total": 230,
+      "kept": 122,
+      "removed": 108,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 139,
+      "total": 165,
+      "kept": 91,
+      "removed": 74,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 115,
+      "total": 62,
+      "kept": 57,
+      "removed": 5,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 57,
+      "total": 146,
+      "kept": 110,
+      "removed": 36,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 178,
+      "total": 60,
+      "kept": 42,
+      "removed": 18,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 172,
+      "total": 300,
+      "kept": 276,
+      "removed": 24,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 126,
+      "total": 129,
+      "kept": 105,
+      "removed": 24,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 118,
+      "total": 59,
+      "kept": 59,
+      "removed": 0,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 36,
+      "total": 118,
+      "kept": 92,
+      "removed": 26,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 44,
+      "total": 93,
+      "kept": 64,
+      "removed": 29,
+      "majority_label": 1
+    },
+    {
+      "leaf_id": 7,
+      "total": 85,
+      "kept": 78,
+      "removed": 7,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 92,
+      "total": 60,
+      "kept": 41,
+      "removed": 19,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 185,
+      "total": 66,
+      "kept": 66,
+      "removed": 0,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 49,
+      "total": 54,
+      "kept": 42,
+      "removed": 12,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 96,
+      "total": 118,
+      "kept": 65,
+      "removed": 53,
+      "majority_label": 1
+    },
+    {
+      "leaf_id": 187,
+      "total": 93,
+      "kept": 87,
+      "removed": 6,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 64,
+      "total": 87,
+      "kept": 61,
+      "removed": 26,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 91,
+      "total": 51,
+      "kept": 35,
+      "removed": 16,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 122,
+      "total": 104,
+      "kept": 100,
+      "removed": 4,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 95,
+      "total": 54,
+      "kept": 34,
+      "removed": 20,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 203,
+      "total": 85,
+      "kept": 80,
+      "removed": 5,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 196,
+      "total": 81,
+      "kept": 81,
+      "removed": 0,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 15,
+      "total": 57,
+      "kept": 53,
+      "removed": 4,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 60,
+      "total": 55,
+      "kept": 52,
+      "removed": 3,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 17,
+      "total": 118,
+      "kept": 118,
+      "removed": 0,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 32,
+      "total": 66,
+      "kept": 50,
+      "removed": 16,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 119,
+      "total": 53,
+      "kept": 52,
+      "removed": 1,
+      "majority_label": 0
+    },
+    {
+      "leaf_id": 179,
+      "total": 60,
+      "kept": 46,
+      "removed": 14,
+      "majority_label": 0
+    }
+  ]
+}
